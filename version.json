@@ -1,0 +1,9 @@
+{
+  "latest": "1.3",
+  "message": "Please update to version 1.3 from https://gunyahjohn.itch.io/claudeilla",
+  "minimumBuild": 2,
+  "netVersion": 39,
+  "signers": [
+    "eaf07c547e5e9dba9f30b7b77cbb50789b612ad47142d5d9f2afcbed51ab2b5a"
+  ]
+}
